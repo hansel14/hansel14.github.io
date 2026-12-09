@@ -1,20 +1,173 @@
 <!DOCTYPE html>
-<html lang"en">
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hobby Hunting Morels</title>
-  <link rel="stylesheet" href="index.css">
+
+  <!-- ================================================================
+       PAGE TITLE & DESCRIPTION  —  edit these two lines
+       ================================================================ -->
+  <title>Your Name — Selected Works</title>
+  <meta name="description" content="Portfolio of academic papers, public relations writing, and creative work by Your Name.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%231f4a3f'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%23f5f1e8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Welcome to My Website</h1>
-      <nav>
-      <ul>
-        <li><a href="hunting.index">Home</a></li>
-      </ul>
+
+  <!-- ================================================================
+       HEADER / NAVIGATION
+       The nav links are repeated in every page's footer and header.
+       To rename a section, change the label AND the href here and in
+       the other four .html files.
+       ================================================================ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">Your Name</span>
+        <span class="brand__sub">Selected Works</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="academic.html">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html">Creative</a>
+        <a href="resume.html">Resume</a>
       </nav>
+    </div>
   </header>
-  
+
+  <main>
+
+    <!-- ================================================================
+         HERO
+         Replace "Your Name", the tagline, and the lead paragraph with
+         your own. The <em> wraps the italic, accent-coloured words.
+         ================================================================ -->
+    <section class="hero wrap">
+      <div class="hero__grid">
+        <div class="reveal">
+          <p class="eyebrow">Academic · Public Relations · Creative</p>
+          <h1>Your Name —<br>scholar, <em>writer</em>, and&nbsp;maker.</h1>
+        </div>
+        <aside class="hero__aside reveal" data-delay="1">
+          <div class="hero__rule"></div>
+          <p class="hero__lead">
+            A one- or two-sentence introduction. Say what you study, what you
+            write about, and what you make — in your own voice.
+          </p>
+          <ul class="quicklinks">
+            <li><a href="academic.html">Academic works</a></li>
+            <li><a href="writing.html">Writing &amp; PR</a></li>
+            <li><a href="creative.html">Creative work</a></li>
+            <li><a href="resume.html">Résumé</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ABOUT  —  replace the paragraphs below with your bio.
+         ================================================================ -->
+    <section class="section wrap" id="about">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 class="section__title">About</h2>
+        <p class="section__intro">
+          Replace this short bio. Two or three paragraphs is plenty — who you
+          are, your research interests, and the through-line that connects your
+          academic, professional, and creative work.
+        </p>
+      </div>
+      <div class="prose">
+        <p>
+          Write your bio here. You can mention your field, your current
+          affiliation, the questions that drive your work, and the kinds of
+          projects you take on.
+        </p>
+        <p>
+          A second paragraph is a good place for professional background,
+          awards, or the audiences you write for.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         COLLECTIONS  —  edit the three cards below to match your sections.
+         Each links to the page where the full list lives.
+         ================================================================ -->
+    <section class="section wrap" id="collections">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Collections</h2>
+        <p class="section__intro">Three bodies of work, each with its own page.</p>
+      </div>
+
+      <div class="entry-list">
+        <article class="entry reveal">
+          <div class="entry__meta"><span class="tag">Academic</span>Papers &amp; research</div>
+          <div>
+            <h3 class="entry__title"><a href="academic.html">Academic Works</a></h3>
+            <p class="entry__body">Peer-reviewed papers, conference presentations, working papers, and theses.</p>
+            <div class="entry__links"><a href="academic.html">Browse →</a></div>
+          </div>
+        </article>
+
+        <article class="entry reveal" data-delay="1">
+          <div class="entry__meta"><span class="tag">Writing</span>Public relations</div>
+          <div>
+            <h3 class="entry__title"><a href="writing.html">Writing &amp; Public Relations</a></h3>
+            <p class="entry__body">Op-eds, essays, press releases, campaign copy, and communications strategy.</p>
+            <div class="entry__links"><a href="writing.html">Browse →</a></div>
+          </div>
+        </article>
+
+        <article class="entry reveal" data-delay="2">
+          <div class="entry__meta"><span class="tag">Creative</span>Fiction &amp; more</div>
+          <div>
+            <h3 class="entry__title"><a href="creative.html">Creative Works</a></h3>
+            <p class="entry__body">Poetry, short fiction, photography, and other creative projects.</p>
+            <div class="entry__links"><a href="creative.html">Browse →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CALL TO ACTION  —  update the email address below.
+         ================================================================ -->
+    <section class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>Get in touch</h2>
+          <p>For collaborations, commissions, speaking, or press enquiries, reach me at the address below.</p>
+        </div>
+        <a href="mailto:your@email.com">your@email.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================================
+       FOOTER  —  update the email and social links.
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-year>2026</span> Your Name. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="mailto:your@email.com">Email</a>
+        <a href="academic.html">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html">Creative</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Works — Your Name</title>
+  <meta name="description" content="Peer-reviewed papers, conference presentations, working papers, and theses by Your Name.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%231f4a3f'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%23f5f1e8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">Your Name</span>
+        <span class="brand__sub">Selected Works</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="academic.html" aria-current="page">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html">Creative</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================================================================
+         PAGE HEADING
+         ================================================================ -->
+    <section class="hero wrap">
+      <div class="hero__grid">
+        <div class="reveal">
+          <p class="eyebrow">Collection 01</p>
+          <h1>Academic <em>works</em></h1>
+        </div>
+        <aside class="hero__aside reveal" data-delay="1">
+          <div class="hero__rule"></div>
+          <p class="hero__lead">Peer-reviewed papers, conference talks, working papers, and theses.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: JOURNAL ARTICLES
+         ----------------------------------------------------------------
+         HOW TO ADD AN ENTRY
+         Copy the commented <article class="entry"> template below, remove
+         the comment markers, and replace the text. Each entry needs:
+           .entry__meta   — the year and an optional tag
+           .entry__title  — the title (link it if you have a PDF/DOI)
+           .entry__body   — a one- to two-sentence abstract
+           .entry__links  — links to the PDF, DOI, or publisher
+         Delete the <div class="empty"> block once you add real entries.
+         ================================================================ -->
+    <section class="section wrap" id="journal-articles">
+      <div class="section__head">
+        <span class="section__num">A</span>
+        <h2 class="section__title">Journal Articles</h2>
+        <p class="section__intro">Peer-reviewed publications. List the most recent first.</p>
+      </div>
+
+      <div class="entry-list">
+        <!-- EXAMPLE ENTRY — copy this whole block, uncomment it, and edit:
+        <article class="entry">
+          <div class="entry__meta">
+            <span class="tag">2025</span>
+            Journal Name, vol. 12(3)
+          </div>
+          <div>
+            <h3 class="entry__title"><a href="#">Title of your paper goes here</a></h3>
+            <p class="entry__body">A one- to two-sentence abstract or summary of the paper, its argument, and its contribution.</p>
+            <div class="entry__links">
+              <a href="#">PDF</a>
+              <a href="#">DOI</a>
+            </div>
+          </div>
+        </article>
+        -->
+        <div class="empty">
+          <div class="empty__mark">§</div>
+          <p class="empty__title">No journal articles listed yet</p>
+          <p class="empty__hint">Open <code>academic.html</code> and add an <code>&lt;article class="entry"&gt;</code> for each paper — see the commented template above this block.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: CONFERENCE PAPERS & PRESENTATIONS
+         ================================================================ -->
+    <section class="section wrap" id="conference">
+      <div class="section__head">
+        <span class="section__num">B</span>
+        <h2 class="section__title">Conference Papers &amp; Talks</h2>
+        <p class="section__intro">Presentations, proceedings, and invited talks.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">§</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add one <code>&lt;article class="entry"&gt;</code> per talk or proceedings paper in <code>academic.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: WORKING PAPERS & PREPRINTS
+         ================================================================ -->
+    <section class="section wrap" id="working-papers">
+      <div class="section__head">
+        <span class="section__num">C</span>
+        <h2 class="section__title">Working Papers &amp; Preprints</h2>
+        <p class="section__intro">Drafts and papers under review or in progress.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">§</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add one <code>&lt;article class="entry"&gt;</code> per working paper in <code>academic.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: THESIS / DISSERTATION
+         ================================================================ -->
+    <section class="section wrap" id="thesis">
+      <div class="section__head">
+        <span class="section__num">D</span>
+        <h2 class="section__title">Thesis &amp; Dissertation</h2>
+        <p class="section__intro">Long-form research work and its abstract.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">§</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add your thesis title, institution, year, and abstract in <code>academic.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-year>2026</span> Your Name. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="mailto:your@email.com">Email</a>
+        <a href="academic.html">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html">Creative</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
