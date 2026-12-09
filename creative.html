@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Works — Your Name</title>
+  <meta name="description" content="Poetry, short fiction, photography, and creative projects by Your Name.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%231f4a3f'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='58' fill='%23f5f1e8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">Your Name</span>
+        <span class="brand__sub">Selected Works</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="academic.html">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html" aria-current="page">Creative</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero wrap">
+      <div class="hero__grid">
+        <div class="reveal">
+          <p class="eyebrow">Collection 03</p>
+          <h1>Creative <em>works</em></h1>
+        </div>
+        <aside class="hero__aside reveal" data-delay="1">
+          <div class="hero__rule"></div>
+          <p class="hero__lead">Poetry, short fiction, photography, and other projects made for their own sake.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: POETRY
+         ----------------------------------------------------------------
+         HOW TO ADD AN ENTRY
+         Copy the commented <article class="entry"> template, uncomment it,
+         and replace the text. For creative work you can drop the abstract
+         and just list the title, where it appeared, and a link.
+         Delete the <div class="empty"> block once you add real entries.
+         ================================================================ -->
+    <section class="section wrap" id="poetry">
+      <div class="section__head">
+        <span class="section__num">A</span>
+        <h2 class="section__title">Poetry</h2>
+        <p class="section__intro">Published and unpublished poems.</p>
+      </div>
+      <div class="entry-list">
+        <!-- EXAMPLE ENTRY — copy, uncomment, and edit:
+        <article class="entry">
+          <div class="entry__meta">
+            <span class="tag">Poem</span>
+            2024
+          </div>
+          <div>
+            <h3 class="entry__title"><a href="#">Title of the poem</a></h3>
+            <p class="entry__body">Published in <em>Journal Name</em>, issue 4.</p>
+            <div class="entry__links">
+              <a href="#">Read</a>
+            </div>
+          </div>
+        </article>
+        -->
+        <div class="empty">
+          <div class="empty__mark">✶</div>
+          <p class="empty__title">No poems listed yet</p>
+          <p class="empty__hint">Open <code>creative.html</code> and add an <code>&lt;article class="entry"&gt;</code> for each poem — see the commented template above this block.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: SHORT FICTION
+         ================================================================ -->
+    <section class="section wrap" id="fiction">
+      <div class="section__head">
+        <span class="section__num">B</span>
+        <h2 class="section__title">Short Fiction</h2>
+        <p class="section__intro">Stories, flash fiction, and excerpts.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">✶</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add one <code>&lt;article class="entry"&gt;</code> per story in <code>creative.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: PHOTOGRAPHY & VISUAL
+         To show an image, put it in an "images" folder and use:
+         <img src="images/your-photo.jpg" alt="Description of the photo">
+         inside an entry. Keep images reasonably sized for the web.
+         ================================================================ -->
+    <section class="section wrap" id="visual">
+      <div class="section__head">
+        <span class="section__num">C</span>
+        <h2 class="section__title">Photography &amp; Visual</h2>
+        <p class="section__intro">Photographs, illustration, and visual projects.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">✶</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add images with <code>&lt;img&gt;</code> inside an <code>&lt;article class="entry"&gt;</code> in <code>creative.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION: OTHER PROJECTS
+         ================================================================ -->
+    <section class="section wrap" id="projects">
+      <div class="section__head">
+        <span class="section__num">D</span>
+        <h2 class="section__title">Other Projects</h2>
+        <p class="section__intro">Experiments, zines, collaborations, and everything else.</p>
+      </div>
+      <div class="entry-list">
+        <div class="empty">
+          <div class="empty__mark">✶</div>
+          <p class="empty__title">Nothing here yet</p>
+          <p class="empty__hint">Add one <code>&lt;article class="entry"&gt;</code> per project in <code>creative.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span data-year>2026</span> Your Name. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="mailto:your@email.com">Email</a>
+        <a href="academic.html">Academic</a>
+        <a href="writing.html">Writing</a>
+        <a href="creative.html">Creative</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
